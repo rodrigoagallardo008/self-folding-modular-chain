@@ -18,3 +18,13 @@ The portfolio pairs the simulated fold sequences with recordings of the physical
 | [First iteration (PDF)](fabrication/iteration-01.pdf) | Compare the early module drawing with the ring model. |
 
 The [team’s project page](https://www.sergiomutis.com/mit-universal-folding-chain-robot) shows the folding simulations and prototype. The archived ring files document one part of the 12-module assembly.
+
+## Module parts
+
+| Part | Use in the 12-module prototype |
+| --- | --- |
+| Spherical shell | Houses the circular socket and slotted joint opening. |
+| Articulated arm | Connects adjacent units so the chain can fold and rotate. |
+| Printed ring | The [STEP solid](fabrication/ring/ring.step) preserves the archived ring geometry for CAD inspection. |
+
+[Sergio Mutis’s assembly study](https://www.sergiomutis.com/mit-universal-folding-chain-robot) documents the module architecture and his work implementing the folding algorithm.
